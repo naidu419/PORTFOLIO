@@ -1,0 +1,224 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+
+background:#050b10;
+overflow:hidden;
+
+}
+
+/* Header */
+
+header{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:25px 60px;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+z-index:100;
+
+}
+
+.logo{
+
+color:white;
+font-size:40px;
+font-weight:700;
+
+}
+
+nav{
+
+display:flex;
+gap:45px;
+
+}
+
+nav a{
+
+text-decoration:none;
+color:white;
+font-size:18px;
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:#58c4ff;
+
+}
+
+.active{
+
+background:white;
+color:black;
+padding:10px 22px;
+border-radius:10px;
+
+}
+
+.resume{
+    display:inline-block;
+    padding:15px 35px;
+    border-radius:40px;
+    background:white;
+    color:black;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.resume:hover{
+    background:#58c4ff;
+    color:white;
+}
+
+.hero{
+
+width:100%;
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+position:relative;
+
+}
+
+.background{
+
+position:absolute;
+width:100%;
+height:100%;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+.background img{
+
+width:60%;
+opacity:.8;
+
+}
+
+.overlay{
+
+position:absolute;
+text-align:center;
+color:white;
+
+}
+
+.overlay h1{
+
+font-size:90px;
+font-weight:700;
+
+}
+
+.overlay p{
+
+font-size:35px;
+margin-top:20px;
+color:#d0d0d0;
+
+}
+.overlay h1{
+    font-size: 40px;
+}
+.overlay p{
+    font-size: 30px;
+}
+/* Space after previous section */
+.scroll-section{
+    width: 100%;
+    padding: 80px 0;
+    background: #111;
+    overflow: hidden;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    min-height: 100vh;
+    padding: 80px 10%;
+}
+
+/* Marquee Container */
+.marquee{
+    white-space: nowrap;
+    overflow: hidden;
+}
+.nav-btns{
+    display:flex;
+    justify-content:space-between;
+    margin-top:50px;
+}
+.nav-btns{
+    margin-top:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#00abf0;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#008ac7;
+}
+.nav-btns{
+    display:flex;
+    justify-content:flex-end;
+    margin-top:30px;
+}
+
+/* Animation */
+@keyframes scrollLeft{
+    from{
+        transform: translateX(100%);
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}
+/* Animation */
+
+@keyframes rotate{
+
+0%{
+
+transform:rotate(0deg);
+
+}
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}

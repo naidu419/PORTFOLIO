@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Achievements</title>
+ <link rel="stylesheet" href="Achievements.css">
+</head>
+<body>
+
+<h1 class="section-title">Achievements</h1>
+
+<p class="section-description">
+Achievements that reflect my dedication to continuous learning, technical excellence, and problem-solving through coding challenges, technical events, certifications, and project development.
+</p>
+
+<div class="certification-container">
+
+    <div class="cert-card">
+        <img src="badge1.png" alt="Xhorizon Achievement Badge">
+        <h2>LeetCode 50 Days Badge 2025</h2>
+    </div>
+
+    <div class="cert-card">
+        <img src="badge2.png" alt="SIDDHARTH HACKFEST">
+        <h2>LeetCode 50 Days Badge 2026</h2>
+    </div>
+
+    <div class="cert-card">
+        <img src="100.gif" alt="CodeChef Badge">
+        <h2>LeetCode 100 Days Badge 2026</h2>
+    </div>
+    <div class="cert-card">
+        <img src="may.png" alt="LeetCode 2025">
+        <h2>LeetCode  DCC May Badge 2026</h2>
+    </div>
+
+</div>
+
+<!-- Lightbox -->
+
+<div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <img id="popup-img">
+</div>
+
+<div class="nav-btns">
+
+        <a href="certificates.html" class="btn prev">← Previous</a>
+
+        <a href="link.html" class="btn next">Next →</a>
+
+    </div>
+
+<script>
+
+const lightbox=document.getElementById("lightbox");
+const popup=document.getElementById("popup-img");
+const close=document.querySelector(".close");
+
+document.querySelectorAll(".cert-card img").forEach(img=>{
+
+img.onclick=function(){
+
+lightbox.style.display="flex";
+popup.src=this.src;
+
+}
+
+});
+
+close.onclick=function(){
+
+lightbox.style.display="none";
+
+}
+
+lightbox.onclick=function(e){
+
+if(e.target===lightbox){
+
+lightbox.style.display="none";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

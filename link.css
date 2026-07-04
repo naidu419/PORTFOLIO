@@ -1,0 +1,139 @@
+.connect-page{
+    height:100vh;
+    background:#060b11;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.gmail-row{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:30px 0 40px;
+    margin-bottom:80px;
+}
+.gmail-row a{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    text-decoration:none;
+    color:rgb(212, 200, 200);
+}
+
+.gmail-row span{
+    font-size:800px;   /* Make only the email text bigger */
+    font-weight:bold;
+}
+
+.gmail-row img{
+    width:40px;
+    height:40px;
+}
+.email-link{
+    font-size:40px;
+    font-weight:bold;
+    color:white;
+    text-decoration:none;
+}
+
+/* Moving Text */
+.marquee{
+    width:100%;
+    overflow:hidden;
+    margin-bottom:60px;
+}
+
+.marquee-content{
+    display:inline-flex;
+    gap:60px;
+    white-space:nowrap;
+    animation:move 20s linear infinite;
+}
+
+.marquee-content span{
+    color:#d7e0df;
+    font-size:55px;
+    font-weight:bold;
+}
+
+@keyframes move{
+    from{transform:translateX(100%);}
+    to{transform:translateX(-100%);}
+}
+
+/* Heading */
+.connect-page h2{
+    color:white;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+/* Social Links */
+.social-links{
+    display:flex;
+    gap:35px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.social-links a{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    text-decoration:none;
+    color:white;
+    font-size:22px;
+    transition:.3s;
+}
+
+.social-links a:hover{
+    color:#00ffee;
+    transform:translateY(-5px);
+}
+
+.social-links i{
+    font-size:26px;
+}
+
+/* LeetCode icon */
+.icon{
+    width:30px;
+    height:30px;
+    object-fit:contain;
+
+}
+.github-link{
+    margin-right:60px; /* Increase or decrease as needed */
+}
+.nav-btns{
+    display:flex;
+    justify-content:space-between;
+    margin-top:50px;
+    padding:0 60px;
+}
+
+.btn{
+    padding:12px 25px;
+    text-decoration:none;
+    background:#00abf0;
+    color:white;
+    border-radius:8px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+
+.btn:hover{
+    background:#008ac7;
+}
+
+.prev{
+    background:#555;
+}
+
+.prev:hover{
+    background:#333;
+}

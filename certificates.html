@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certificates</title>
+<link rel="stylesheet" href="certificates.css">
+
+
+</head>
+<body>
+
+<h1 class="section-title">Certificates</h1>
+
+<p class="section-description">
+Certificates earned through workshops, online courses, internships, and technical training programs, showcasing my practical skills, continuous learning, and commitment to professional growth.
+</p>
+
+<div class="certification-container">
+
+    <div class="cert-card">
+        <img src="JavaScript.png" alt="JavaScript Certificate">
+        <h2>JavaScript - HackerRank</h2>
+    </div>
+
+    <div class="cert-card">
+        <img src="sql.png" alt="SQL Certificate">
+        <h2>SQL - HackerRank</h2>
+    </div>
+
+    <div class="cert-card">
+        <img src="java.png" alt="Java Certificate">
+        <h2>Java - HackerRank</h2>
+    </div>
+
+    <div class="cert-card">
+        <img src="gcd.png" alt="Google Cloud Certificate">
+        <h2>Google Cloud - GCD</h2>
+    </div>
+
+</div>
+
+<!-- Full Screen Image Popup -->
+
+<div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img id="lightbox-img">
+</div>
+
+<div class="nav-btns">
+
+        <a href="certifications.html" class="btn prev">← Previous</a>
+
+        <a href="Achievements.html" class="btn next">Next →</a>
+
+    </div>
+
+<script>
+
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+const closeBtn = document.querySelector(".close");
+
+document.querySelectorAll(".cert-card img").forEach(img => {
+
+    img.addEventListener("click", function(){
+
+        lightbox.style.display = "flex";
+        lightboxImg.src = this.src;
+
+    });
+
+});
+
+closeBtn.addEventListener("click", function(){
+
+    lightbox.style.display = "none";
+
+});
+
+lightbox.addEventListener("click", function(e){
+
+    if(e.target === lightbox){
+
+        lightbox.style.display = "none";
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
