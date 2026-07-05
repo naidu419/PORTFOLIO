@@ -44,15 +44,9 @@
 
 <section class="hero">
 
-<div class="background">
-
-    <img src="OIP (1).webp">
-
-</div>
-
 <div class="overlay">
 
-    <h1>Aspiring Front-End developer</h1>
+    <h1>Starting Aspiring Front-End Developer</h1>
     <p>Welcome to my portfolio! I am an aspiring Front-End Developer passionate <br>
         about creating modern, responsive, and user-friendly web applications.<br>
         Along with front-end development, I have experience in SQL database design <br>
@@ -65,5 +59,19 @@
 </div>
 </div>
 </section>
+</section>
+
+<script>
+    (function() {
+        const THRESHOLD = 80; // pixels scrolled before image appears
+        function onScroll() {
+            if (window.scrollY > THRESHOLD) document.body.classList.add('image-visible');
+            else document.body.classList.remove('image-visible');
+        }
+        window.addEventListener('scroll', onScroll, { passive: true });
+        // initial check
+        onScroll();
+    })();
+</script>
 </body>
 </html>

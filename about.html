@@ -5,9 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About Me</title>
   <link rel="stylesheet" href="about.css">
+  <link rel="stylesheet" href="page-transition.css">
   
 </head>
 <body>
+<div class="page-transition-overlay" aria-hidden="true"></div>
 
   <section class="about-section">
     <div class="about-container">
@@ -39,5 +41,29 @@
     <a href="skills.html" class="btn next">Next →</a>
 
 
+<script>
+const overlay = document.querySelector('.page-transition-overlay');
+const links = document.querySelectorAll('a[href]');
+
+function goToPage(link) {
+  if (!link || link.target === '_blank' || link.href.startsWith('mailto:')) return;
+  const href = link.getAttribute('href');
+  if (!href || href.startsWith('#')) return;
+  overlay.classList.add('active');
+  document.body.classList.add('page-transition-active');
+  setTimeout(() => {
+    window.location.href = href;
+  }, 500);
+}
+
+links.forEach(link => {
+  link.addEventListener('click', function (event) {
+    const href = this.getAttribute('href');
+    if (!href || href.startsWith('#') || href.startsWith('mailto:')) return;
+    event.preventDefault();
+    goToPage(this);
+  });
+});
+</script>
 </body>
 </html>
